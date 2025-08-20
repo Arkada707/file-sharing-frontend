@@ -1,0 +1,373 @@
+.public-dashboard {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 2vw;
+}
+
+.public-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.public-header h2 {
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.public-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.public-content {
+  display: grid;
+  gap: 40px;
+}
+
+.public-upload {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.public-upload h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.folders-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.folders-section h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.folder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.folder-card {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.folder-card:hover {
+  background: #e9ecef;
+  border-color: #667eea;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.folder-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.folder-card h4 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.folder-card p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.folder-card small {
+  color: #999;
+  font-size: 12px;
+}
+
+.files-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.files-section h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.file-list {
+  display: grid;
+  gap: 15px;
+}
+
+.file-item {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.file-item:hover {
+  background: #e9ecef;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.file-icon {
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.file-details {
+  flex: 1;
+}
+
+.file-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+  word-break: break-all;
+}
+
+.file-meta {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.file-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.download-btn {
+  padding: 8px 16px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #218838;
+}
+
+.folder-header {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #5a6268;
+}
+
+.folder-header h2 {
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.folder-header p {
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}
+
+.no-files {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+  font-size: 16px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Hierarchical folder tree styles */
+.folder-tree {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e9ecef;
+}
+
+.folder-item-tree {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.folder-item-tree:hover {
+  background-color: #f8f9fa;
+}
+
+.folder-item-tree:last-child {
+  border-bottom: none;
+}
+
+.folder-tree-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #666;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.expand-btn:hover {
+  color: #333;
+  background-color: #e9ecef;
+  border-radius: 4px;
+}
+
+.folder-tree-content {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.folder-tree-content .folder-icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.folder-tree-content .folder-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.level-1 {
+  background-color: #fafafa;
+}
+
+.level-2 {
+  background-color: #f5f5f5;
+}
+
+.level-3 {
+  background-color: #f0f0f0;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  margin: 15px 0;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #666;
+}
+
+.breadcrumb-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.breadcrumb-btn:hover {
+  background-color: #e9ecef;
+  text-decoration: underline;
+}
+
+.separator {
+  color: #999;
+  margin: 0 4px;
+}
+
+@media (max-width: 768px) {
+  .public-dashboard {
+    padding: 4vw;
+  }
+  
+  .folder-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .file-item {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .file-info {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .file-actions {
+    width: 100%;
+  }
+  
+  .download-btn {
+    width: 100%;
+  }
+}
